@@ -5,7 +5,10 @@ import argparse
 
 def greet(name: str = "World") -> str:
     """Return a greeting for the given name."""
-    return f"Hello, {name}!"
+    if name == "":
+        return "Please try again with a name."
+    else:
+        return f"Hello, {name}!"
 
 
 def main() -> None:
