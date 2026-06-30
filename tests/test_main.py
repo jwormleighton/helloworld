@@ -9,3 +9,6 @@ def test_greet_default() -> None:
 
 def test_greet_custom_name() -> None:
     assert greet("Alice") == "Hello, Alice!"
+
+def test_greet_no_name() -> None:
+    assert greet("") == "Please try again with a name."
